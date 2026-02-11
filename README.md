@@ -1,33 +1,94 @@
-# Code Generator Pro
+# 🚀 ProjectLayeredApp
 
 ![.NET](https://img.shields.io/badge/.NET-Framework%204.7.2-blueviolet)
-![Architecture](https://img.shields.io/badge/Architecture-4--Tier-blue)
+![Architecture](https://img.shields.io/badge/Architecture-Layered-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
 
-Automates the creation of structured C# WinForms projects by generating clean, repeatable architecture scaffolding. This tool eliminates repetitive setup work while enforcing consistent project organization.
-
----
-
-## Overview
-
-**Code Generator Pro** is a desktop application that generates ready-to-use C# WinForms project structures following a layered architecture approach.
-
-Instead of manually creating folders, classes, and boilerplate files, the generator builds a clean foundation instantly �� helping developers start faster with a maintainable structure.
-
-The goal is to improve productivity, consistency, and architectural discipline when creating new projects.
+A professional **Code Generator Suite** built with a clean **Layered Architecture**.  
+This tool automates WinForms project scaffolding and database schema generation to accelerate development while enforcing architectural best practices.
 
 ---
 
-## Architecture
+## 📌 Project Overview
 
-The generator produces solutions organized using a **4-tier architecture**, promoting separation of concerns and maintainability.
+**ProjectLayeredApp** eliminates repetitive setup work by providing a unified dashboard that launches specialized generators.
 
-Dependency flow:
+Instead of manually creating project structures or database scripts, developers interact with visual tools that produce consistent, production-ready outputs.
 
-```
-UI ⇾ Business Logic ⇾ Code Generation ⇾ Infrastructure
-```
+### Goals
 
-### Architecture Diagram
+- ⚡ Faster development workflow  
+- 📐 Architectural consistency  
+- 🧠 Learning professional layered design  
+- 🛠 Reduced manual boilerplate work  
+
+---
+
+# 💻 Generator Dashboard
+
+The dashboard is the central hub that allows developers to choose which generator to run.
+
+<p align="center">
+  <img src="docs/main-dashboard-launcher.png" width="750" alt="Generator Dashboard">
+</p>
+
+### Dashboard Responsibilities
+
+- Unified navigation between generators  
+- Clean workflow entry point  
+- Visual feedback and selection system  
+
+---
+
+# 🧩 WinForms Generator
+
+Automatically scaffolds structured Windows Forms projects.
+
+## WinForms UI Preview
+
+<p align="center">
+  <img src="docs/WinForms/UI-Preview.png" width="700" alt="WinForms Generator UI">
+</p>
+
+## Generated Output Example
+
+<p align="center">
+  <img src="docs/WinForms/generated-structure.png" width="700" alt="Generated WinForms Output">
+</p>
+
+### Capabilities
+
+- Structured WinForms project layout  
+- Ready-to-build Visual Studio solution  
+- Organized UI file generation  
+
+---
+
+# 🗄 Database Generator
+
+The database generator module is currently under active development.
+
+Planned features:
+
+- Visual schema designer  
+- SQL Server script generation  
+- POCO class generation  
+- Constraint management  
+
+---
+
+## 🏗 Layered Architecture
+
+The generator itself follows strict separation of concerns:
+
+1. **UI Layer** — Windows Forms interface  
+2. **Business Logic Layer** — validation & coordination  
+3. **Code Generation Layer** — template engine  
+4. **Infrastructure Layer** — file system operations  
+
+---
+
+## 🔁 Architecture Flow
 
 ```mermaid
 graph LR
@@ -39,152 +100,89 @@ graph LR
     style INF fill:#1a1a1a,color:#fff
 ```
 
-### Layers
-
-**Presentation Layer (UI)**  
-Handles user interaction and application flow.
-
-**Business Logic Layer (BLL)**  
-Validates inputs and enforces application rules.
-
-**Code Generation Layer**  
-Processes templates and generates structured source files.
-
-**Infrastructure Layer**  
-Manages filesystem operations and project structure creation.
-
 ---
 
-## What the Generator Creates
-
-Example generated structure:
+## 📁 Project Structure
 
 ```
-ProjectLayerdApp/
+ProjectLayeredApp/
 ∣
-⊢ 📁UI/
-∣   ∟ 📄Forms
+⊢− 📁UI/
+∣   ⊢− 📄Dashboard
+∣   ⊢− 📄WinForms Generator
+∣   ∟ 📄Database Generator (WIP)
 ∣
-⊢ 📁BLL/
-∣   ∟ 📄Services
-∣
-⊢ 📁CodeGen/
-∣   ∟ 📄Templates
-∣
-∟ 📁Infrastructure/
-    ∟ 📄FileSystem
+⊢− 📁BLL/
+∣     ∟ 📄Services
+⊢− 📁CodeGenerator/
+∣     ∟ 📄Templates
+⊢− 📁Infrastructure/
+∣      ∟ 📄FileSystem
+∟ docs/
+    ∟ screenshots
 ```
 
-Each layer is scaffolded with starter classes to accelerate development while maintaining organization.
-
 ---
 
-## Key Features
-
-- Automated layered project scaffolding
-- Input validation before generation
-- Modular template system
-- Desktop WinForms interface
-- Consistent folder and naming structure
-- Extensible architecture design
-
----
-
-## UI Preview
-
-<p align="center">
-  <img src="docs/UI-Preview.png" width="400" alt="Main Window">
-  <img src="docs/generated-structure.png" width="400" alt="Generated Structure">
-</p>
-
-Suggested screenshots:
-
-- Main generator window  
-- Generated folder structure  
-- Example generated file  
-
----
-
-## Why This Project Exists
-
-Starting a new project often involves repetitive setup work − creating folders, organizing layers, and writing boilerplate classes.
-
-This tool was built to:
-
-- Reduce manual setup time
-- Enforce architectural consistency
-- Provide reusable project foundations
-- Support learning structured software design
-
-It reflects practical understanding of layered architecture and automation in desktop development.
-
----
-
-## Technology Stack
-
-- C# WinForms
-- .NET Framework 4.7.2
-- File System IO
-- Template-driven code generation
-- Layered architecture principles
-
----
-
-## Roadmap
-
-- SQL Server schema ⇢ model generation
-- Optional 3-tier architecture support
-
----
-
-## Installation & Usage
+## 🧰 Getting Started
 
 ### Requirements
 
-- Windows OS
-- Visual Studio 2019 or later
-- .NET Framework 4.7.2 Runtime
+- Windows 10 / 11  
+- Visual Studio 2019+  
+- .NET Framework 4.7.2  
 
-### Setup
+---
 
-Clone the repository:
+### Installation
 
+Clone repository:
+
+```bash
+git clone https://github.com/yourusername/ProjectLayeredApp.git
 ```
-git clone https://github.com/yourusername/Code-Generator-Pro.git
-```
 
-Open the solution:
+Open:
 
 ```
 Code Generator.sln
 ```
 
-Restore dependencies and run:
+Restore packages → Build → Run.
+
+---
+
+## 🎯 Roadmap
+
+- Advanced SQL Server schema generation  
+- 3-Tier architecture templates  
+- Custom template engine expansion  
+
+---
+
+## 🤝 Contributing
 
 ```
-F5
+git checkout -b feature/YourFeature
+git commit -m "Add feature"
+git push origin feature/YourFeature
 ```
 
----
-
-## Learning Value
-
-This project demonstrates:
-
-- Architectural thinking
-- Automation design
-- Layer separation
-- Desktop UI implementation
-- Template-driven code generation
-
-It serves both as a productivity tool and a portfolio project showcasing structured engineering practices.
+Open a Pull Request.
 
 ---
 
-## License
+## 📜 License
 
-MIT License
+MIT License — see LICENSE file.
 
 ---
 
-*Built and maintained ❤️ by Salec Mohamed-lamin*
+## ❤ Author
+
+Built with passion by **Salec Mohamed-lamin**
+
+---
+
+> Automation + Architecture = Professional Development Workflow
+
