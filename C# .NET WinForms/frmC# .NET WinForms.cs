@@ -11,12 +11,12 @@ using Code_Generator_Buisness;
 
 namespace Code_Generator
 {
-    public partial class frmCodeGenerator : Form
+    public partial class frmWinFomsGenerator : Form
     {
         private enum enGenerationMode { WinForms = 1, SQLServer = 2, ThreeTierArchitecture = 3 };
 
        enGenerationMode _Mode = enGenerationMode.WinForms;
-        public frmCodeGenerator()
+        public frmWinFomsGenerator()
         {
             InitializeComponent();
         }

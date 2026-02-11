@@ -52,10 +52,28 @@
     <Compile Include="C# .NET WinForms\frmC# .NET WinForms.Designer.cs">
       <DependentUpon>frmC# .NET WinForms.cs</DependentUpon>
     </Compile>
+    <Compile Include="Database\frmDatabaseGenerator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Database\frmDatabaseGenerator.Designer.cs">
+      <DependentUpon>frmDatabaseGenerator.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Generator\frmCodeGenerator.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Generator\frmCodeGenerator.Designer.cs">
+      <DependentUpon>frmCodeGenerator.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <EmbeddedResource Include="C# .NET WinForms\frmC# .NET WinForms.resx">
       <DependentUpon>frmC# .NET WinForms.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Database\frmDatabaseGenerator.resx">
+      <DependentUpon>frmDatabaseGenerator.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Generator\frmCodeGenerator.resx">
+      <DependentUpon>frmCodeGenerator.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

@@ -1,6 +1,6 @@
 ﻿namespace Code_Generator
 {
-    partial class frmCodeGenerator
+    partial class frmWinFomsGenerator
     {
         /// <summary>
         /// Required designer variable.
@@ -72,7 +72,7 @@
             this.panel1.Dock = System.Windows.Forms.DockStyle.Top;
             this.panel1.Location = new System.Drawing.Point(0, 0);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(929, 60);
+            this.panel1.Size = new System.Drawing.Size(925, 60);
             this.panel1.TabIndex = 0;
             // 
             // label1
@@ -319,7 +319,7 @@
             this.pictureBox4.TabIndex = 2;
             this.pictureBox4.TabStop = false;
             // 
-            // frmCodeGenerator
+            // frmWinFomsGenerator
             // 
             this.AcceptButton = this.btnGenerateProject;
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 17F);
@@ -327,7 +327,7 @@
             this.AutoValidate = System.Windows.Forms.AutoValidate.EnableAllowFocusChange;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(11)))), ((int)(((byte)(15)))), ((int)(((byte)(42)))));
             this.CancelButton = this.btnClose;
-            this.ClientSize = new System.Drawing.Size(929, 584);
+            this.ClientSize = new System.Drawing.Size(925, 580);
             this.ControlBox = false;
             this.Controls.Add(this.pictureBox4);
             this.Controls.Add(this.btnGenerateProject);
@@ -341,7 +341,7 @@
             this.Font = new System.Drawing.Font("Segoe UI", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
             this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
-            this.Name = "frmCodeGenerator";
+            this.Name = "frmWinFomsGenerator";
             this.ShowIcon = false;
             this.ShowInTaskbar = false;
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
